@@ -15,6 +15,7 @@
 ![](https://i.imgur.com/kXPyZIf.png)
 
 6. 분기를 눌러서 새 브랜치를 생성한다
+
 ![](https://i.imgur.com/Z4yqvBq.png)
 ![](https://i.imgur.com/Riq4doj.png)
 ![](https://i.imgur.com/sU6uiuw.png)
