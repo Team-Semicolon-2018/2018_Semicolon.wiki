@@ -1,5 +1,5 @@
 
-1. 비주얼 스튜디오 익스텐션을 설치한다
+1. 비주얼 스튜디오 익스텐션을 설치한다 [참고](https://github.com/ComputerPark/2018_Semicolon/wiki/Visual-Studio-2017-Github-Extension-설치법)
 
 2. 깃허브에 가서 clone or download 버튼을 클릭한다음 open in visual studio를 누른다
 ![](https://i.imgur.com/Q33XR5i.png)
