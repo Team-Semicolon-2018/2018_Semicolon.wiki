@@ -31,8 +31,6 @@
 9. 이제 수정한 브랜치를 도로 마스터로 병합하기 위해 pull request를 한다.
 ![](https://i.imgur.com/wK8Bl6D.png)
 ![](https://i.imgur.com/UceLuAj.png)
-![](https://i.imgur.com/UceLuAj.png)
-![](https://i.imgur.com/ZJolA0K.png)
 ![](https://i.imgur.com/ZJolA0K.png)
 ![](https://i.imgur.com/JR13EgD.png)
 
